@@ -11,7 +11,7 @@ module.exports = {
   // The clientId and clientSecret are used to authenticate the user with Microsoft Graph API using OAuth. You would
   // not need to change anything here if you can authenticate with your personal Microsoft account with OneDrive International.
   clientId: '3414e4ac-2880-48c6-9c06-7e32d1875a93',
-  obfuscatedClientSecret: 'U2FsdGVkX18ieOuoQd7vmaco7mb3g8VKzhn9lY9C+B/ARqbnfZ954vxQusNlw67WoxfMCbNyuJ5QOUJyuJs/0A==',
+  obfuscatedClientSecret: 'U2FsdGVkX1+wwL0IC7kUe24U/4ZCeBmGFPiLRrKSOfR3nj+6l2idJjCINBoEQTF4QRPkuSXcQGd6OjogPeY0OA==',
 
   // The redirectUri is the URL that the user will be redirected to after they have authenticated with Microsoft Graph API.
   // Likewise, you would not need to change redirectUri if you are using your personal Microsoft account with OneDrive International.
